@@ -1,0 +1,3 @@
+case,index,p,actual,Pclass,Sex,Age,SibSp,Parch,Fare,Embarked,Name
+highest,759,0.9972855,1,1,female,33.0,0,0,86.5,S,"Rothes, the Countess. of (Lucy Noel Martha Dyer-Edwards)"
+lowest,271,0.0074752797,1,3,male,25.0,0,0,0.0,S,"Tornquist, Mr. William Henry"

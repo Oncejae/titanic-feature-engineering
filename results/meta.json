@@ -1,0 +1,34 @@
+{
+ "n_rows": 891,
+ "n_cols": 12,
+ "md5": "61fdd54abdbf6a85b778e937122e1194",
+ "train_shape": [
+  712,
+  10
+ ],
+ "test_shape": [
+  179,
+  10
+ ],
+ "train_pos_rate": 0.38342696629213485,
+ "test_pos_rate": 0.3854748603351955,
+ "N_SEL": 8,
+ "selected_features": [
+  "FarePerPerson",
+  "Age",
+  "Fare",
+  "Title_Mr",
+  "Sex_male",
+  "Sex_female",
+  "Pclass",
+  "FamilySize"
+ ],
+ "versions": {
+  "pandas": "3.0.5",
+  "numpy": "2.5.3",
+  "sklearn": "1.9.1",
+  "xgboost": "3.4.1",
+  "lightgbm": "4.7.0",
+  "shap": "0.54.1"
+ }
+}

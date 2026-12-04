@@ -1,0 +1,2 @@
+best_estimator,best_cv_roc_auc,test_accuracy,test_precision,test_recall,test_f1,test_roc_auc,best_config
+xgboost,0.8947555492226339,0.8100558659217877,0.8301886792452831,0.6376811594202898,0.7213114754098361,0.841897233201581,"{""n_estimators"": 18, ""max_leaves"": 4, ""min_child_weight"": 0.07174345933058664, ""learning_rate"": 0.23240461840890267, ""subsample"": 0.925892913266517, ""colsample_bylevel"": 0.8420072705885041, ""colsample_bytree"": 0.9544820029682644, ""reg_alpha"": 0.0009765625, ""reg_lambda"": 0.005503192155157768}"

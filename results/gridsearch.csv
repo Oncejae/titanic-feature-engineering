@@ -1,0 +1,3 @@
+model,n_candidates,best_cv_roc_auc,best_params,test_accuracy,test_precision,test_recall,test_f1,test_roc_auc,sec
+LogReg,40,0.8693648343413234,"{""model__C"": 1, ""prep__num__imputer__strategy"": ""mean"", ""select__max_features"": 12}",0.8156424581005587,0.7727272727272727,0.7391304347826086,0.7555555555555555,0.8696969696969696,43.40201950073242
+XGBoost,96,0.8964778268579208,"{""model__learning_rate"": 0.1, ""model__max_depth"": 3, ""model__n_estimators"": 300, ""prep__num__imputer__strategy"": ""mean"", ""select__max_features"": 15}",0.7988826815642458,0.7894736842105263,0.6521739130434783,0.7142857142857143,0.8173254281949933,112.60968565940857

@@ -1,0 +1,5 @@
+scaler,n_iter,convergence_warning
+none,717,False
+standard,43,False
+minmax,33,False
+robust,55,False

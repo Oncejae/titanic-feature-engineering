@@ -1,0 +1,4 @@
+,features
+top8,"FarePerPerson, Age, Fare, Title_Mr, Sex_male, Sex_female, Pclass, FamilySize"
+"top8, |r|>=0.9 제거","FarePerPerson, Age, Fare, Title_Mr, Sex_male, Pclass, FamilySize"
+"top8, |r|>=0.8 제거","FarePerPerson, Age, Title_Mr, Pclass, FamilySize"
